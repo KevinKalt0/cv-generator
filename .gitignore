@@ -1,0 +1,17 @@
+# Environnement virtuel — régénérable, ne jamais commiter
+.venv/
+
+# Bytecode compilé par Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Fichier de variables d'environnement (secrets, clés API)
+.env
+
+# Config locale de VS Code
+.vscode/
+
+# Fichiers générés par le projet
+output/
+*.pdf
